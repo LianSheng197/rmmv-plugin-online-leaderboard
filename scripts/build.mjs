@@ -13,7 +13,7 @@ const mode = process.argv[3] === "dev" ? "dev" : "production";
 const availableTargets = [
   {
     id: "leaderboard",
-    config: "vite.leaderboard.config.js",
+    config: "vite.config.js",
     output: resolve("dist/Leaderboard.js"),
     temporary: resolve("dist/.Leaderboard.es5.js")
   }

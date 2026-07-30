@@ -1,0 +1,47 @@
+/*:
+ * @plugindesc v__LEADERBOARD_VERSION__ 通用線上排行榜上傳與遊戲內顯示。
+ * @author uwspro
+ *
+ * @param Endpoint URL
+ * @desc 排行榜伺服器網址
+ * @type string
+ * @default
+ *
+ * @param Request Timeout
+ * @desc 排行榜請求逾時毫秒數。
+ * @type number
+ * @min 1000
+ * @max 60000
+ * @default 10000
+ *
+ * @param Nickname Max Length
+ * @desc 暱稱顯示寬度；半形算 1，中文與全形字元算 2。
+ * @type number
+ * @min 1
+ * @max 32
+ * @default 16
+ *
+ * @help
+ * 版本：__LEADERBOARD_VERSION__
+ *
+ * 插件指令：
+ *   Leaderboard Show
+ *   Leaderboard Mock
+ *
+ * JavaScript API：
+ *   Leaderboard.endpoint = "https://...";
+ *   Leaderboard.setData("任意字串");
+ *   Leaderboard.setData({ score: 1000, clearTime: "00:10:00" });
+ *   Leaderboard.requestNickname();
+ *   Leaderboard.submit(nickname);
+ *   Leaderboard.submit(nickname, payload);
+ *   Leaderboard.fetch();
+ *   Leaderboard.show();
+ *   Leaderboard.showMock();
+ *
+ * Leaderboard Show 會先要求暱稱，再載入排行榜。
+ * 確認暱稱後會提交 setData() 設定的資料，再載入排行榜。
+ * setData() 接受字串或可 JSON.stringify 的物件。
+ * 
+ * Leaderboard Mock 會先要求暱稱，再把暱稱寫入假資料排行榜。
+ */

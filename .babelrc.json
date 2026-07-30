@@ -1,0 +1,14 @@
+{
+  "compact": false,
+  "presets": [
+    [
+      "@babel/preset-env",
+      {
+        "targets": {
+          "chrome": "41"
+        },
+        "modules": false
+      }
+    ]
+  ]
+}
